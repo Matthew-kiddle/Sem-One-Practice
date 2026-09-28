@@ -5,16 +5,16 @@
 #Gather User Input
 title = input("Enter the title: ")
 
-barValueOne = float(input("Enter value of first Bar: "))
-barValueTwo = float(input("Enter value of second Bar: "))
-barValueThree = float(input("Enter value of third Bar: "))
+barValueOne = float(input("Enter value of first bar: "))
+barValueTwo = float(input("Enter value of second bar: "))
+barValueThree = float(input("Enter value of third bar: "))
 
-barColourOne = input("Enter colour of first Bar: ")
-barColourTwo = input("Enter colour of second Bar: ")
-barColourThree = input("Enter colour of third Bar: ")
+barColourOne = input("Enter colour of first bar: ")
+barColourTwo = input("Enter colour of second bar: ")
+barColourThree = input("Enter colour of third bar: ")
 
-barX = float(input("Enter the x position of the bars: "))
-barY = float(input("Enter the y position of the bars: "))
+graphX = float(input("Enter the x position of the graph: "))
+graphY = float(input("Enter the y position of the graph: "))
 
 #Width of bars on graph
 barWidth = 85
@@ -25,19 +25,19 @@ from SimpleGraphics import *
 
 #Print the title
 setFont("Arial", 20, "bold")
-text(barX + barWidth * 1.5 + barDistance + 50, barY - 315, title)
+text(graphX + barWidth * 1.5 + barDistance + 50, graphY - 315, title)
 
 #draw outline of graph
-line(barX, barY - 300, barX, barY, barX + 400, barY)
+line(graphX, graphY - 300, graphX, graphY, graphX + 400, graphY)
 
 #Draw the first bar
 setFill(barColourOne)
-rect(barX + 50, barY - barValueOne, barWidth, barValueOne)
+rect(graphX + 57, graphY - barValueOne, barWidth, barValueOne)
 
 #draw the second bar
 setFill(barColourTwo)
-rect(barX + 50 + barDistance + barWidth, barY - barValueTwo, barWidth, barValueTwo)
+rect(graphX + 57 + barDistance + barWidth, graphY - barValueTwo, barWidth, barValueTwo)
 
 #draw the third bar
 setFill(barColourThree)
-rect(barX + 50 + 2 * barDistance + 2 * barWidth, barY - barValueThree, barWidth, barValueThree)
+rect(graphX + 57 + 2 * barDistance + 2 * barWidth, graphY - barValueThree, barWidth, barValueThree)
