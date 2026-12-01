@@ -80,15 +80,15 @@ from SimpleGraphics import *
 
 numOfSections = 5
 chartColours = ["red", "orange", "yellow", "green", "blue", "purple"]
-radius = 200
+radius = 400
 sectionValue = [10,20,30,20]
 totalValue = 100
 
 for i in range(numOfSections - 1):
     setFill(chartColours[i])
-    pieSlice(400, 300, radius, radius, 360 * (sum(sectionValue[:i]) / totalValue), 360 * (sectionValue[i] / totalValue))
+    pieSlice(200, 100, radius, radius, 360 * (sum(sectionValue[:i]) / totalValue), 360 * (sectionValue[i] / totalValue))
     print ("Start angle: ", 360 * sum(sectionValue[:i]) / totalValue, "  angle: ", 360 * (sectionValue[i] / totalValue))
     
 setFill(chartColours[numOfSections - 1])
-pieSlice(400, 300, radius, radius, 360 * sum(sectionValue)/totalValue, 360 * (totalValue -sum(sectionValue)) / totalValue)
+pieSlice(200, 100, radius, radius, 360 * sum(sectionValue)/totalValue, 360 * (totalValue -sum(sectionValue)) / totalValue)
 print ("Final Start angle: ", 360 * sum(sectionValue) / totalValue, "  Final angle: ", 360 * (totalValue - sum(sectionValue)) / totalValue)
